@@ -1,0 +1,177 @@
+[
+  {
+    "brand": "Toyota",
+    "model": "RAV4",
+    "year": 2023,
+    "price": 2500000,
+    "bodyType": "SUV"
+  },
+  {
+    "brand": "Toyota",
+    "model": "Camry",
+    "year": 2024,
+    "price": 2200000,
+    "bodyType": "Sedan"
+  },
+  {
+    "brand": "Toyota",
+    "model": "Highlander",
+    "year": 2023,
+    "price": 3500000,
+    "bodyType": "SUV"
+  },
+  {
+    "brand": "Honda",
+    "model": "CR-V",
+    "year": 2024,
+    "price": 2800000,
+    "bodyType": "SUV"
+  },
+  {
+    "brand": "Honda",
+    "model": "Accord",
+    "year": 2023,
+    "price": 2300000,
+    "bodyType": "Sedan"
+  },
+  {
+    "brand": "BMW",
+    "model": "X5",
+    "year": 2024,
+    "price": 5500000,
+    "bodyType": "SUV"
+  },
+  {
+    "brand": "BMW",
+    "model": "X3",
+    "year": 2023,
+    "price": 4200000,
+    "bodyType": "SUV"
+  },
+  {
+    "brand": "BMW",
+    "model": "3 Series",
+    "year": 2024,
+    "price": 3800000,
+    "bodyType": "Sedan"
+  },
+  {
+    "brand": "Audi",
+    "model": "Q7",
+    "year": 2023,
+    "price": 6000000,
+    "bodyType": "SUV"
+  },
+  {
+    "brand": "Audi",
+    "model": "Q5",
+    "year": 2024,
+    "price": 4500000,
+    "bodyType": "SUV"
+  },
+  {
+    "brand": "Audi",
+    "model": "A6",
+    "year": 2023,
+    "price": 4800000,
+    "bodyType": "Sedan"
+  },
+  {
+    "brand": "Mercedes",
+    "model": "GLE",
+    "year": 2024,
+    "price": 5800000,
+    "bodyType": "SUV"
+  },
+  {
+    "brand": "Mercedes",
+    "model": "E-Class",
+    "year": 2023,
+    "price": 5200000,
+    "bodyType": "Sedan"
+  },
+  {
+    "brand": "Ford",
+    "model": "Kuga",
+    "year": 2022,
+    "price": 1800000,
+    "bodyType": "SUV"
+  },
+  {
+    "brand": "Ford",
+    "model": "Explorer",
+    "year": 2023,
+    "price": 3200000,
+    "bodyType": "SUV"
+  },
+  {
+    "brand": "Volkswagen",
+    "model": "Tiguan",
+    "year": 2024,
+    "price": 2400000,
+    "bodyType": "SUV"
+  },
+  {
+    "brand": "Volkswagen",
+    "model": "Touareg",
+    "year": 2023,
+    "price": 3800000,
+    "bodyType": "SUV"
+  },
+  {
+    "brand": "Kia",
+    "model": "Sportage",
+    "year": 2024,
+    "price": 2400000,
+    "bodyType": "SUV"
+  },
+  {
+    "brand": "Kia",
+    "model": "Sorento",
+    "year": 2023,
+    "price": 2900000,
+    "bodyType": "SUV"
+  },
+  {
+    "brand": "Hyundai",
+    "model": "Tucson",
+    "year": 2023,
+    "price": 2200000,
+    "bodyType": "SUV"
+  },
+  {
+    "brand": "Hyundai",
+    "model": "Santa Fe",
+    "year": 2024,
+    "price": 2700000,
+    "bodyType": "SUV"
+  },
+  {
+    "brand": "Nissan",
+    "model": "X-Trail",
+    "year": 2023,
+    "price": 2600000,
+    "bodyType": "SUV"
+  },
+  {
+    "brand": "Nissan",
+    "model": "Qashqai",
+    "year": 2024,
+    "price": 2300000,
+    "bodyType": "SUV"
+  },
+  {
+    "brand": "Mazda",
+    "model": "CX-5",
+    "year": 2024,
+    "price": 2500000,
+    "bodyType": "SUV"
+  },
+  {
+    "brand": "Mazda",
+    "model": "CX-9",
+    "year": 2023,
+    "price": 3300000,
+    "bodyType": "SUV"
+  }
+]

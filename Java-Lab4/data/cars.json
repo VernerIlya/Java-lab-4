@@ -1,0 +1,242 @@
+[
+  {
+    "brand": "Toyota",
+    "model": "Camry",
+    "year": 2005,
+    "engine": "2.4L V4",
+    "engineScore": 85,
+    "chassisScore": 75
+  },
+  {
+    "brand": "Toyota",
+    "model": "Corolla",
+    "year": 2005,
+    "engine": "1.8L V4",
+    "engineScore": 78,
+    "chassisScore": 82
+  },
+  {
+    "brand": "Toyota",
+    "model": "RAV4",
+    "year": 2015,
+    "engine": "2.5L V4",
+    "engineScore": 88,
+    "chassisScore": 85
+  },
+  {
+    "brand": "Honda",
+    "model": "Civic",
+    "year": 2012,
+    "engine": "1.8L V4",
+    "engineScore": 82,
+    "chassisScore": 80
+  },
+  {
+    "brand": "Honda",
+    "model": "Accord",
+    "year": 2008,
+    "engine": "2.4L V4",
+    "engineScore": 79,
+    "chassisScore": 76
+  },
+  {
+    "brand": "Honda",
+    "model": "CR-V",
+    "year": 2018,
+    "engine": "2.0L V4",
+    "engineScore": 90,
+    "chassisScore": 88
+  },
+  {
+    "brand": "BMW",
+    "model": "X5",
+    "year": 2010,
+    "engine": "3.0L V6",
+    "engineScore": 92,
+    "chassisScore": 85
+  },
+  {
+    "brand": "BMW",
+    "model": "3 Series",
+    "year": 2015,
+    "engine": "2.0L V4",
+    "engineScore": 87,
+    "chassisScore": 83
+  },
+  {
+    "brand": "BMW",
+    "model": "5 Series",
+    "year": 2012,
+    "engine": "3.0L V6",
+    "engineScore": 89,
+    "chassisScore": 86
+  },
+  {
+    "brand": "Audi",
+    "model": "A4",
+    "year": 2016,
+    "engine": "2.0L V4",
+    "engineScore": 84,
+    "chassisScore": 82
+  },
+  {
+    "brand": "Audi",
+    "model": "A6",
+    "year": 2014,
+    "engine": "3.0L V6",
+    "engineScore": 91,
+    "chassisScore": 87
+  },
+  {
+    "brand": "Audi",
+    "model": "Q5",
+    "year": 2019,
+    "engine": "2.0L V4",
+    "engineScore": 86,
+    "chassisScore": 84
+  },
+  {
+    "brand": "Mercedes",
+    "model": "C-Class",
+    "year": 2013,
+    "engine": "2.0L V4",
+    "engineScore": 83,
+    "chassisScore": 81
+  },
+  {
+    "brand": "Mercedes",
+    "model": "E-Class",
+    "year": 2011,
+    "engine": "3.0L V6",
+    "engineScore": 88,
+    "chassisScore": 85
+  },
+  {
+    "brand": "Ford",
+    "model": "Focus",
+    "year": 2009,
+    "engine": "1.6L V4",
+    "engineScore": 76,
+    "chassisScore": 78
+  },
+  {
+    "brand": "Ford",
+    "model": "Mondeo",
+    "year": 2014,
+    "engine": "2.0L V4",
+    "engineScore": 81,
+    "chassisScore": 79
+  },
+  {
+    "brand": "Ford",
+    "model": "Kuga",
+    "year": 2017,
+    "engine": "2.0L V4",
+    "engineScore": 85,
+    "chassisScore": 83
+  },
+  {
+    "brand": "Volkswagen",
+    "model": "Golf",
+    "year": 2012,
+    "engine": "1.4L V4",
+    "engineScore": 79,
+    "chassisScore": 80
+  },
+  {
+    "brand": "Volkswagen",
+    "model": "Passat",
+    "year": 2015,
+    "engine": "2.0L V4",
+    "engineScore": 84,
+    "chassisScore": 82
+  },
+  {
+    "brand": "Volkswagen",
+    "model": "Tiguan",
+    "year": 2018,
+    "engine": "2.0L V4",
+    "engineScore": 87,
+    "chassisScore": 85
+  },
+  {
+    "brand": "Lada",
+    "model": "Vesta",
+    "year": 2017,
+    "engine": "1.6L V4",
+    "engineScore": 65,
+    "chassisScore": 72
+  },
+  {
+    "brand": "Lada",
+    "model": "Granta",
+    "year": 2015,
+    "engine": "1.6L V4",
+    "engineScore": 62,
+    "chassisScore": 70
+  },
+  {
+    "brand": "Kia",
+    "model": "Rio",
+    "year": 2016,
+    "engine": "1.4L V4",
+    "engineScore": 77,
+    "chassisScore": 78
+  },
+  {
+    "brand": "Kia",
+    "model": "Sportage",
+    "year": 2019,
+    "engine": "2.0L V4",
+    "engineScore": 86,
+    "chassisScore": 84
+  },
+  {
+    "brand": "Hyundai",
+    "model": "Solaris",
+    "year": 2014,
+    "engine": "1.6L V4",
+    "engineScore": 75,
+    "chassisScore": 77
+  },
+  {
+    "brand": "Hyundai",
+    "model": "Tucson",
+    "year": 2018,
+    "engine": "2.0L V4",
+    "engineScore": 84,
+    "chassisScore": 82
+  },
+  {
+    "brand": "Nissan",
+    "model": "Qashqai",
+    "year": 2017,
+    "engine": "2.0L V4",
+    "engineScore": 83,
+    "chassisScore": 81
+  },
+  {
+    "brand": "Nissan",
+    "model": "X-Trail",
+    "year": 2015,
+    "engine": "2.5L V4",
+    "engineScore": 85,
+    "chassisScore": 83
+  },
+  {
+    "brand": "Mazda",
+    "model": "CX-5",
+    "year": 2018,
+    "engine": "2.5L V4",
+    "engineScore": 89,
+    "chassisScore": 86
+  },
+  {
+    "brand": "Mazda",
+    "model": "6",
+    "year": 2016,
+    "engine": "2.5L V4",
+    "engineScore": 87,
+    "chassisScore": 84
+  }
+]

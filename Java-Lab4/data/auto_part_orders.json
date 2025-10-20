@@ -1,0 +1,218 @@
+[
+  {
+    "clientName": "Иванов Иван Иванович",
+    "orderDate": "2025-10-10",
+    "parts": [
+      {
+        "name": "Турбина Garrett",
+        "category": "двигатель",
+        "price": 45000.0,
+        "quantity": 2
+      },
+      {
+        "name": "Топливный насос",
+        "category": "двигатель",
+        "price": 7500.0,
+        "quantity": 3
+      },
+      {
+        "name": "Свечи зажигания NGK",
+        "category": "двигатель",
+        "price": 1200.0,
+        "quantity": 15
+      }
+    ]
+  },
+  {
+    "clientName": "Петров Петр Петрович",
+    "orderDate": "2025-08-20",
+    "parts": [
+      {
+        "name": "Тормозные диски Brembo",
+        "category": "тормоза",
+        "price": 6000.0,
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "clientName": "Сидоров Сергей Васильевич",
+    "orderDate": "2025-10-15",
+    "parts": [
+      {
+        "name": "Распредвал",
+        "category": "двигатель",
+        "price": 25000.0,
+        "quantity": 1
+      },
+      {
+        "name": "Топливный насос",
+        "category": "двигатель",
+        "price": 7500.0,
+        "quantity": 3
+      },
+      {
+        "name": "Амортизатор KYB",
+        "category": "подвеска",
+        "price": 4500.0,
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "clientName": "Кузнецов Алексей Дмитриевич",
+    "orderDate": "2025-10-05",
+    "parts": [
+      {
+        "name": "АКПП Aisin",
+        "category": "трансмиссия",
+        "price": 120000.0,
+        "quantity": 1
+      },
+      {
+        "name": "Турбина Garrett",
+        "category": "двигатель",
+        "price": 45000.0,
+        "quantity": 2
+      },
+      {
+        "name": "Ролик натяжителя",
+        "category": "двигатель",
+        "price": 1800.0,
+        "quantity": 5
+      }
+    ]
+  },
+  {
+    "clientName": "Новикова Мария Сергеевна",
+    "orderDate": "2025-10-17",
+    "parts": [
+      {
+        "name": "Воздушный фильтр",
+        "category": "фильтры",
+        "price": 800.0,
+        "quantity": 12
+      },
+      {
+        "name": "Масляный фильтр",
+        "category": "фильтры",
+        "price": 500.0,
+        "quantity": 20
+      },
+      {
+        "name": "Топливный фильтр",
+        "category": "фильтры",
+        "price": 900.0,
+        "quantity": 10
+      }
+    ]
+  },
+  {
+    "clientName": "Васильев Дмитрий Олегович",
+    "orderDate": "2025-09-30",
+    "parts": [
+      {
+        "name": "Пружина подвески",
+        "category": "подвеска",
+        "price": 3200.0,
+        "quantity": 4
+      },
+      {
+        "name": "Ремень ГРМ",
+        "category": "двигатель",
+        "price": 3500.0,
+        "quantity": 7
+      },
+      {
+        "name": "Термостат",
+        "category": "охлаждение",
+        "price": 2200.0,
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "clientName": "Смирнова Анна Викторовна",
+    "orderDate": "2025-10-13",
+    "parts": [
+      {
+        "name": "Радиатор охлаждения",
+        "category": "охлаждение",
+        "price": 8500.0,
+        "quantity": 2
+      },
+      {
+        "name": "Компрессор кондиционера",
+        "category": "кондиционер",
+        "price": 15000.0,
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "clientName": "Попов Игорь Николаевич",
+    "orderDate": "2025-10-08",
+    "parts": [
+      {
+        "name": "Конденсатор кондиционера",
+        "category": "кондиционер",
+        "price": 7200.0,
+        "quantity": 2
+      },
+      {
+        "name": "Фара передняя",
+        "category": "оптика",
+        "price": 12500.0,
+        "quantity": 3
+      },
+      {
+        "name": "Фонарь задний",
+        "category": "оптика",
+        "price": 6800.0,
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "clientName": "Федоров Максим Андреевич",
+    "orderDate": "2025-09-25",
+    "parts": [
+      {
+        "name": "Аккумулятор Varta",
+        "category": "электрика",
+        "price": 9500.0,
+        "quantity": 6
+      },
+      {
+        "name": "Трос стояночного тормоза",
+        "category": "тормоза",
+        "price": 1500.0,
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "clientName": "Морозова Екатерина Павловна",
+    "orderDate": "2025-10-12",
+    "parts": [
+      {
+        "name": "Тормозной суппорт",
+        "category": "тормоза",
+        "price": 8200.0,
+        "quantity": 2
+      },
+      {
+        "name": "Сцепление LUK",
+        "category": "трансмиссия",
+        "price": 18500.0,
+        "quantity": 3
+      },
+      {
+        "name": "Свечи зажигания NGK",
+        "category": "двигатель",
+        "price": 1200.0,
+        "quantity": 15
+      }
+    ]
+  }
+]
